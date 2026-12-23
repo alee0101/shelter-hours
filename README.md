@@ -4,11 +4,11 @@ Plain HTML, CSS and JavaScript. Nothing to install and no build step.
 
 - `index.html`: all the page content
 - `style.css`: colors, fonts, layout and animation
-- `main.js`: the door sign, the step timeline, the questions accordion and the contact form
+- `main.js`: the door sign, the step timeline and the questions accordion
 - `assets/img/og.jpg`: the image shown when the link is shared
 
 ## Where messages go
-- **Contact form:** it doesn't send anything by itself. Pressing "Send message" opens the visitor's email app with a message to anthonyjlee0511@gmail.com already filled in.
+- **"Send an email" button:** opens the visitor's email app with a message to anthonyjlee0511@gmail.com.
 - **Volunteer buttons:** these open an email to the same address until the Google Form exists. To switch them to the form, paste its link into `VOLUNTEER_FORM_URL` at the top of `main.js`.
 - **"Bring it to your shelter" button:** opens an email to the same address.
 

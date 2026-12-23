@@ -115,22 +115,4 @@
     });
   });
 
-  /* ---------- contact form: opens the visitor's email app ---------- */
-  const form = $("#contactForm");
-  form.addEventListener("submit", e => {
-    e.preventDefault();
-    const data = new FormData(form);
-    const name = (data.get("name") || "").trim();
-    const email = (data.get("email") || "").trim();
-    const message = (data.get("message") || "").trim();
-    const role = data.get("role") || "";
-    const err = $("#formError");
-    if (!name || !message || !/^\S+@\S+\.\S+$/.test(email)) { err.hidden = false; return; }
-    err.hidden = true;
-    const subject = `Shelter Hours: message from ${name} (${role})`;
-    const body = `${message}\n\nName: ${name}\nEmail: ${email}\nI'm a: ${role}`;
-    location.href = `mailto:${EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-    const ok = $("#formSuccess");
-    ok.hidden = false; ok.focus();
-  });
 })();
