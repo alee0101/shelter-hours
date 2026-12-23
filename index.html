@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.classList.remove("no-js")</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shelter Hours: a doctor at the shelter, every week</title>
+<meta name="description" content="Shelter Hours brings a weekly video visit with a volunteer California doctor into Bay Area homeless shelters. Doctors volunteer from anywhere; shelters provide a quiet room.">
+<meta name="theme-color" content="#F3EEE4">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Shelter Hours: a doctor at the shelter, every week">
+<meta property="og:description" content="Weekly telehealth visits with volunteer California doctors, inside Bay Area homeless shelters.">
+<meta property="og:image" content="https://anthony-lee0101.github.io/shelter-hours/assets/img/og.jpg">
+<meta property="og:url" content="https://anthony-lee0101.github.io/shelter-hours/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M32 6 L12 26 M32 6 L52 26' stroke='%231E2422' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3Ccircle cx='32' cy='6' r='4' fill='%231E2422'/%3E%3Crect x='6' y='24' width='52' height='34' rx='6' fill='%23D2462B'/%3E%3Cpath d='M22 41h20M32 31v20' stroke='%23FBF8F2' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,600..900&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- shared soft hand-drawn line filter for illustrations -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <filter id="rough"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="7"/><feDisplacementMap in="SourceGraphic" scale="1.8"/></filter>
+</svg>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav" id="nav">
+  <div class="wrap nav__inner">
+    <a class="wordmark" href="#top" aria-label="Shelter Hours, back to top">Shelter <span>Hours</span></a>
+    <nav class="nav__links" id="menu" aria-label="Main">
+      <a href="#how">How a visit works</a>
+      <a href="#doctors">For doctors</a>
+      <a href="#shelters">For shelters</a>
+      <a href="#questions">Questions</a>
+      <a class="btn btn--primary nav__menu-cta" href="#" data-volunteer>Volunteer as a doctor</a>
+    </nav>
+    <a class="btn btn--primary btn--sm nav__cta" href="#" data-volunteer>Volunteer</a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="menu" aria-label="Open menu">
+      <span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top">
+  <div class="wrap hero__grid">
+    <div class="hero__copy">
+      <p class="eyebrow" data-reveal>Bay Area · weekly telehealth</p>
+      <h1 data-reveal style="--d:80ms">A doctor at the shelter, <span class="marked">every week.<svg class="marker" viewBox="0 0 300 24" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M4 15 C 60 9, 120 17, 180 12 S 270 11, 296 14"/></svg></span></h1>
+      <p class="lede" data-reveal style="--d:160ms">Shelter Hours brings a video visit with a volunteer California doctor into the shelter, at the same time every week. Care comes to the people who need it, instead of the other way around.</p>
+      <div class="btns" data-reveal style="--d:240ms">
+        <a class="btn btn--primary" href="#" data-volunteer>Volunteer as a doctor</a>
+        <a class="btn btn--ghost" href="#shelters">Bring it to your shelter</a>
+      </div>
+    </div>
+
+    <div class="hero__art">
+      <svg class="door" viewBox="0 0 400 560" aria-hidden="true">
+        <g filter="url(#rough)" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M40 556 V 40 Q 40 14 66 14 H 334 Q 360 14 360 40 V 556"/>
+          <path d="M70 556 V 64 H 330 V 556"/>
+          <rect x="110" y="330" width="180" height="180" rx="6"/>
+          <rect x="128" y="348" width="144" height="144" rx="4" opacity=".5"/>
+          <path d="M20 556 H 380"/>
+        </g>
+      </svg>
+      <div class="sign-rig" id="signRig">
+        <svg class="sign-string" viewBox="0 0 300 110" aria-hidden="true">
+          <path d="M62 106 L150 14 L238 106" fill="none" stroke="#1E2422" stroke-width="2.6" stroke-linecap="round"/>
+          <circle cx="150" cy="12" r="7" fill="#1E2422"/>
+        </svg>
+        <button class="sign" id="sign" aria-pressed="false" aria-label="Door sign: the doctor is in. Press to turn it over.">
+          <span class="sign__face sign__front">
+            <span class="sign__small">The doctor</span>
+            <span class="sign__big">is in</span>
+          </span>
+          <span class="sign__face sign__back">
+            <span class="sign__small">Back</span>
+            <span class="sign__big sign__big--alt">next week</span>
+            <span class="sign__sub">Same time, same room</span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ STRIP ============ -->
+<div class="strip" aria-label="Starting in the Bay Area. Volunteer California doctors. Every week, same time. No cost to shelters or residents.">
+  <div class="strip__track" aria-hidden="true">
+    <span>Starting in the Bay Area</span><i></i><span>Volunteer California doctors</span><i></i><span>Every week, same time</span><i></i><span>No cost to shelters or residents</span><i></i>
+    <span>Starting in the Bay Area</span><i></i><span>Volunteer California doctors</span><i></i><span>Every week, same time</span><i></i><span>No cost to shelters or residents</span><i></i>
+  </div>
+</div>
+
+<!-- ============ WHY ============ -->
+<section class="why">
+  <div class="wrap">
+    <p class="why__text" data-reveal>For many people staying in shelters, seeing a doctor means a long trip, a long wait, and time away from what keeps them steady. So small problems go untreated until they become emergencies. <span>We think the doctor should come to them.</span></p>
+  </div>
+</section>
+
+<!-- ============ HOW A VISIT WORKS ============ -->
+<section class="how" id="how">
+  <div class="wrap how__grid">
+    <header class="how__head">
+      <p class="eyebrow" data-reveal>How a visit works</p>
+      <h2 data-reveal style="--d:80ms">One visit,<br>start to finish.</h2>
+      <p class="how__count" aria-hidden="true"><span id="stepNow">01</span> / 05</p>
+    </header>
+
+    <ol class="steps" id="steps">
+      <li class="step" data-step="1">
+        <span class="step__dot" aria-hidden="true"></span>
+        <span class="step__num">01</span>
+        <h3>We set up the room.</h3>
+        <p>We bring a laptop with a good camera and speaker and set it up in a quiet, private room at the shelter. Staff don't need to set anything up.</p>
+      </li>
+      <li class="step" data-step="2">
+        <span class="step__dot" aria-hidden="true"></span>
+        <span class="step__num">02</span>
+        <h3>A doctor joins on Zoom.</h3>
+        <p>A volunteer doctor licensed in California joins from home or their office. It's the same time every week, so residents know when to come.</p>
+      </li>
+      <li class="step" data-step="3">
+        <span class="step__dot" aria-hidden="true"></span>
+        <span class="step__num">03</span>
+        <h3>Residents are seen one at a time.</h3>
+        <p>Anyone who wants to be seen can come in. Each visit is one person and the doctor, with the door closed.</p>
+      </li>
+      <li class="step" data-step="4">
+        <span class="step__dot" aria-hidden="true"></span>
+        <span class="step__num">04</span>
+        <h3>Notes are taken automatically.</h3>
+        <p>Zoom's AI scribe records the visit notes, fills in a health record for each patient, and saves it as a PDF. The doctor can give the person their full attention.</p>
+      </li>
+      <li class="step" data-step="5">
+        <span class="step__dot" aria-hidden="true"></span>
+        <span class="step__num">05</span>
+        <h3>The same time next week.</h3>
+        <p>Follow-up doesn't depend on a referral or a long trip. The doctor is back next week, and residents can return.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ DOCTORS ============ -->
+<section class="doctors" id="doctors">
+  <div class="wrap doctors__grid">
+    <div class="doctors__intro">
+      <p class="eyebrow" data-reveal>For doctors</p>
+      <h2 data-reveal style="--d:80ms">Volunteer from wherever you are.</h2>
+      <p class="lede" data-reveal style="--d:160ms">You see patients over video. We take care of the room, the equipment and the Zoom link, so your time goes to the patients.</p>
+    </div>
+
+    <div class="doctors__detail">
+      <div class="need" data-reveal>
+        <h3>What you need</h3>
+        <ul class="checks">
+          <li>An active California medical license</li>
+          <li>A computer with a camera and a reliable connection</li>
+          <li>A few hours you can give. We'll find a schedule that works for you.</li>
+        </ul>
+      </div>
+
+      <div class="need" data-reveal style="--d:100ms">
+        <h3>How to sign up</h3>
+        <ol class="mini-steps">
+          <li><b>Fill in a short form.</b> Just your name and email.</li>
+          <li><b>We'll be in touch.</b> We'll find a time together and send you the Zoom link.</li>
+          <li><b>Join the visit.</b> The room will be set up and ready when you log on.</li>
+        </ol>
+      </div>
+
+      <a class="btn btn--primary" href="#" data-volunteer data-reveal style="--d:160ms">Volunteer as a doctor</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SHELTERS ============ -->
+<section class="shelters" id="shelters">
+  <div class="wrap shelters__grid">
+    <div class="shelters__copy">
+      <p class="eyebrow" data-reveal>For shelters</p>
+      <h2 data-reveal style="--d:80ms">You provide the room. We take care of the rest.</h2>
+      <p class="lede lede--light" data-reveal style="--d:140ms">Before the first visit, we come to your shelter to see the space and set everything up. After that, the visit happens every week at a time that works for you.</p>
+      <div class="list" data-reveal style="--d:200ms">
+        <h3>What we ask of you</h3>
+        <ul class="checklist">
+          <li style="--i:0">A quiet room with a door</li>
+          <li style="--i:1">A table and an outlet</li>
+          <li style="--i:2">Letting residents know when the doctor is in</li>
+        </ul>
+      </div>
+      <a class="btn btn--light" data-reveal style="--d:260ms" href="mailto:anthonyjlee0511@gmail.com?subject=Shelter%20Hours%20at%20our%20shelter">Bring Shelter Hours to your shelter</a>
+    </div>
+
+    <figure class="desk" data-reveal style="--d:160ms" aria-label="Drawing of a laptop on a table, with a doctor on the screen">
+      <svg viewBox="0 0 420 330" aria-hidden="true">
+        <g filter="url(#rough)" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M20 232 H 400"/>
+          <path d="M34 232 V 244 H 386 V 232"/>
+          <path d="M80 244 L 128 322 M128 244 L 80 322"/>
+          <path d="M292 244 L 340 322 M340 244 L 292 322"/>
+          <path d="M110 60 H 300 Q 308 60 308 68 V 196 H 102 V 68 Q 102 60 110 60 Z"/>
+          <path d="M84 196 H 326 L 340 226 Q 342 232 334 232 H 76 Q 68 232 70 226 Z"/>
+          <path d="M186 214 H 224"/>
+          <circle cx="205" cy="112" r="22"/>
+          <path d="M160 186 C 162 152, 182 142, 205 142 C 228 142, 248 152, 250 186"/>
+          <path d="M190 146 C 186 166, 190 176, 200 178 M220 146 C 226 168, 222 180, 212 180"/>
+          <circle cx="206" cy="182" r="4"/>
+          <path d="M350 196 H 382 L 378 232 H 354 Z"/>
+          <path d="M382 204 C 394 204, 394 222, 380 222"/>
+        </g>
+        <g class="steam" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity=".6">
+          <path d="M358 186 C 352 174, 366 166, 360 152"/>
+          <path d="M372 186 C 366 172, 380 164, 374 148"/>
+        </g>
+        <circle class="live" cx="128" cy="80" r="5" fill="#D2462B"/>
+      </svg>
+    </figure>
+  </div>
+</section>
+
+<!-- ============ QUESTIONS ============ -->
+<section class="faq" id="questions">
+  <div class="wrap faq__grid">
+    <header class="faq__head" data-reveal>
+      <p class="eyebrow">Questions</p>
+      <h2>Common questions</h2>
+      <p class="muted">Have a question that isn't here? <a href="#contact">Ask us directly.</a></p>
+    </header>
+    <div class="accordion" data-reveal style="--d:100ms">
+      <details>
+        <summary>Is this for emergencies?</summary>
+        <div class="answer"><div><p>No. In an emergency, call 911. Shelter Hours is a regular weekly visit, not urgent care.</p></div></div>
+      </details>
+      <details>
+        <summary>What does it cost?</summary>
+        <div class="answer"><div><p>Nothing, for shelters or for residents. The doctors volunteer their time.</p></div></div>
+      </details>
+      <details>
+        <summary>Who can be seen?</summary>
+        <div class="answer"><div><p>Anyone staying at the shelter who would like to see the doctor. Visits are one at a time, in a private room.</p></div></div>
+      </details>
+      <details>
+        <summary>How are visits written up?</summary>
+        <div class="answer"><div><p>Zoom's AI scribe takes notes during the visit, fills in a health record for that patient, and saves it as a PDF.</p></div></div>
+      </details>
+      <details>
+        <summary>Our shelter isn't in the Bay Area. Can we join?</summary>
+        <div class="answer"><div><p>We're starting in the Bay Area so we can set up every room in person. If you're elsewhere in California, please reach out anyway. It helps us decide where to go next.</p></div></div>
+      </details>
+      <details>
+        <summary>I'm not a doctor. Can I still help?</summary>
+        <div class="answer"><div><p>We'd be glad to hear from you. Send us an email and tell us how you'd like to help.</p></div></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="contact" id="contact">
+  <div class="wrap contact__grid">
+    <div class="contact__intro">
+      <p class="eyebrow" data-reveal>Contact</p>
+      <h2 data-reveal style="--d:80ms">Get in touch.</h2>
+      <p class="lede" data-reveal style="--d:160ms">Whether you're a doctor, work at a shelter, or want to help another way, we'd like to hear from you. We read every message.</p>
+      <p data-reveal style="--d:220ms"><a class="email-link" href="mailto:anthonyjlee0511@gmail.com">anthonyjlee0511@gmail.com</a></p>
+    </div>
+
+    <form class="contact__form" id="contactForm" novalidate data-reveal style="--d:120ms">
+      <fieldset class="roles">
+        <legend>I'm a…</legend>
+        <label><input type="radio" name="role" value="Doctor" checked><span>Doctor</span></label>
+        <label><input type="radio" name="role" value="Shelter"><span>Shelter</span></label>
+        <label><input type="radio" name="role" value="Something else"><span>Something else</span></label>
+      </fieldset>
+      <label class="fld">Your name<input name="name" type="text" autocomplete="name" required></label>
+      <label class="fld">Your email<input name="email" type="email" autocomplete="email" required></label>
+      <label class="fld">Message<textarea name="message" rows="4" required></textarea></label>
+      <p class="form-error" id="formError" role="alert" hidden>Please fill in your name, a valid email and a message.</p>
+      <button class="btn btn--primary" type="submit">Send message</button>
+      <div class="form-success" id="formSuccess" hidden tabindex="-1">
+        <p class="form-success__title">Thank you.</p>
+        <p>Your email app should open with your message ready to send. If it didn't, write to us at <a href="mailto:anthonyjlee0511@gmail.com">anthonyjlee0511@gmail.com</a>.</p>
+      </div>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__inner">
+    <a class="wordmark wordmark--sm" href="#top">Shelter <span>Hours</span></a>
+    <p>Weekly telehealth for Bay Area shelters. Not for emergencies: call 911.</p>
+    <p><a href="mailto:anthonyjlee0511@gmail.com">anthonyjlee0511@gmail.com</a> · © 2026</p>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
