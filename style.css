@@ -170,6 +170,7 @@ h1.in .marker path{stroke-dashoffset:0}
 .need.in .checks li:nth-child(1)::after{transition-delay:.4s}
 .need.in .checks li:nth-child(2)::after{transition-delay:.6s}
 .need.in .checks li:nth-child(3)::after{transition-delay:.8s}
+.need.in .checks li:nth-child(4)::after{transition-delay:1s}
 .mini-steps{list-style:none;counter-reset:m;margin:0;padding:0}
 .mini-steps li{counter-increment:m;position:relative;padding:16px 0 16px 50px;border-bottom:1px solid var(--line)}
 .mini-steps li::before{content:counter(m);position:absolute;left:0;top:14px;width:32px;height:32px;border-radius:50%;background:var(--text);color:var(--bg);display:grid;place-items:center;font:700 14px/1 var(--font-head)}
